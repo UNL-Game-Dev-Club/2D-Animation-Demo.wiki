@@ -42,7 +42,7 @@ private SpriteRenderer sRender;
 ```cs
 animator = gameObject.GetComponent<Animator>();
 sRender = gameObject.GetComponent<SpriteRenderer>();
-``
+```
 
 27. Modify the following code in Update
 
@@ -90,13 +90,13 @@ sRender = gameObject.GetComponent<SpriteRenderer>();
 48. Now open up the CharacterController2DScript from Assets -> Scripts.
 49. Add the following code to the Update method:
 
-'''cs
+```cs
   if (Input.GetButtonDown("Jump"))
             {
                 animator.SetTrigger("SpaceKeyPress");
                 velocity.y = Mathf.Sqrt(2 * jumpHeight * Mathf.Abs(Physics2D.gravity.y));
             }
-'''
+```
 50. Now your character should be able to jump! Try it out!
 51. Next let's animate a turret.
 52. Locate the turret sprite in Sprites -> Enemies -> Turret.
