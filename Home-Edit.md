@@ -1,0 +1,175 @@
+Welcome to the 2D-Animation-Demo wiki! 
+1. Create your own branch from master or a fork by clicking the fork button in the upper right area of github. **Do not commit to master.**
+2. Clone or download the repository from [https://github.com/UNL-Game-Dev-Club/2D-Animation-Demo.git](https://github.com/UNL-Game-Dev-Club/2D-Animation-Demo.git)
+3. Once the repository is cloned, we can start with the Player animations after opening it in Unity (version 2019.2+).
+4. Now in Unity, in the folder view, go to Assets -> Sprites -> Player
+5. Select the "idle" sheet and go through these steps one at a time:
+   * In the inspector, change Texture Type to "Sprite (2D and UI)."
+   * Change Sprite Mode to "Multiple."
+   * Change Pixels Per Unit to 16.
+   * Change the Filter Mode to Point.
+   * Click on "Sprite Editor" button to edit the spritesheet, a new window will pop up.
+   * Click on Slice menu button in the upper left corner, then when the settings window opens, change the pivot to "Bottom."
+   * Click on the Slice button within the menu, then click on Apply in the upper right corner or the sprite editor.
+6. Select the "run" sheet and go through the same steps as above.
+7. Select the "jump" sheet and go through the same steps as above.
+8. Grab the now sliced "idle" spritesheet in the file view and drag it onto the Scene View Window on top of the first building. This will create an animation for it.
+9.  Unity will ask you to save the animation. Create a new folder under Assets called "Animations" and save the animation there. It will create both an animation and animation controller. You can name it "PlayerIdle." The animation controller name will default to "idle_0." Let's change this to "PlayerAnimationController."
+10. Try running the game by clicking on the play button. Notice how the animation works but it doesn't seem quite right?
+11. Go to the PlayerAnimationController, select the idle animation state, and under the inspector, change the Speed to 0.5. This will make the animation cycle at half the speed.
+12. Now we want to give the idle animation we created to the Player object.
+    * Select the currently green player object and under the sprite renderer in the inspector, replace the "Player" sprite with "idle_0" by dragging the "idle_0" sprite on top of the previously named "Player" sprite.
+    * Then edit the collider (green outline) to fit the sprite. This can be done by clicking on "Edit Collider" under the Box Collider 2D section in the inspector.
+    * Add an Animator to the player in the inspector and set the Controller to be the PlayerAnimationController we created.
+13. Now that the player object as the animation and sprite we wanted, we can delete the other animation object we created from the Scene.
+14. Move the Player to a sensible location on top of the building so that she's not floating in midair. Now we can add more animations!
+15. Create the run right animation by grabbing the spritesheet "run" and dragging it into the scene.
+16. When you let go, it will ask you to save it, so save it in Assets -> Animations as "PlayerRunRight."
+17. This will create a new animation controller called "run_0," but we can delete this since we already have an animation controller.
+18. Next, we can go back to the original PlayerAnimationController and drag the PlayerRunRight animation to it. This will create a new animation state in the controller.
+19. Now we can add transitions.
+20. Right click on the PlayerRunRight animation state and select "Make Transition." This will allow you to click on another state to link a transition between them.
+21. Make transitions from PlayerRunRight to PlayerIdle and from PlayerIdle to PlayerRunRight.
+22. Now we need triggers to make the transitions happen under certain conditions. On the upper left corner of the animator window, select Parameters (next to layers), and click on the "+" to add a Trigger.
+23. Name the trigger "RightKeyPress."
+24. Make two more Triggers called "LeftKeyPress" and "NoKeyPress."
+25. Now that we have triggers, we need to code them so that things change as we play the game.
+26. Open up the CharacterController2DScript from Assets -> Scripts.
+27. Modify the script as follows:
+    
+Add the following code to instantiate the Animator and Sprite Renderer objects so that we can reference them and control them from code. This can be added next to the other variables near the top of the code:
+
+```cs
+private Animator animator;
+private SpriteRenderer spriteRenderer;
+```
+
+Add the following code in Awake so that the references for the animator and rendered are made:
+
+```cs
+animator = gameObject.GetComponent<Animator>();
+spriteRenderer = gameObject.GetComponent<SpriteRenderer>();
+```
+
+Modify the following code in Update:
+
+```cs
+if (moveInput != 0)
+    velocity.x = Mathf.MoveTowards(velocity.x, speed * moveInput, walkAcceleration * Time.deltaTime);
+else
+    velocity.x = Mathf.MoveTowards(velocity.x, 0, groundDeacceleration * Time.deltaTime);
+```
+to
+
+```cs
+if (moveInput != 0)
+{
+    velocity.x = Mathf.MoveTowards(velocity.x, speed * moveInput, walkAcceleration * Time.deltaTime);
+    // Right arrow key
+    if(moveInput > 0)
+    {
+        // Set the current trigger to RightKeyPress
+        animator.SetTrigger("RightKeyPress");
+    } 
+    // Left arrow key
+    else
+    {
+        // This allows us to reuse the same "right" animations
+        // for left movement by telling the renderer to flip
+        // on the x-axis
+        spriteRenderer.flipX = true;
+    }
+}
+else
+{
+    velocity.x = Mathf.MoveTowards(velocity.x, 0, groundDeacceleration * Time.deltaTime);
+    // If there's no arrow key input, make sure the sprites
+    // are rendered normally
+    spriteRenderer.flipX = false;
+    // Set the current trigger to NoKeyPress
+    animator.SetTrigger("NoKeyPress");
+}
+```
+
+28. Now that we gave our triggers some code we need to go back to the animation controller and give our transitions these triggers.
+29. In the animation controller, select the transition for PlayerIdle to PlayerRunRight and in the inspector, click the plus button under "Conditions" and include the parameter "RightKeyPress." This will tell the animator to transition to the next state given the parameter is triggered.
+30. Now that we have a condition, we need to make sure that the transition is instant and has no exit time since we want the animation to change the moment a keypress is given. In the inspector, uncheck "HasExitTime" and in the timeline still in the inspector, drag the transition to make it 0, or change it by selecting the settings dropdown right above the timeline and set the Transition parameter to 0.
+31. Update the transition from PlayerRunRight to PlayerIdle to include the parameter "NoKeyPress" using the same previous two steps.
+32. Now we need to create a new state for running left.
+33. Right click anywhere in the animation controller state view and create a new state.
+34. Add PlayerRunRight from the file view to the Motion parameter in the Inspector for the new state. Rename the new state as RunPlayerLeft.
+35. Create the transitions like before from PlayerIdle to PlayerRunLeft and include the parameter "LeftKeyPress" as shown in previous steps. Also make sure to remove transition time and exit time as previous.
+36. Create the transitions from PlayerRunLeft to PlayerIdle and include the parameter "NoKeyPress"
+37. Also create transitions between PlayerRunLeft and PlayerRunRight and include the appropriate parameters.
+38. The transition to PlayerRunLeft should include the parameter "LeftKeyPress" and the transition to PlayerRunRight should include the parameter "RightKeyPress."
+39.  Make sure that for each transition has "HasExitTime" unchecked and no transition time as shown in settings or the timeline.
+40. Now we can add the animations for jumping!
+41. Now in the Sprites -> Player folder, drag the "jump" spritesheet onto the scene to get the jump animations.
+42. Save it in Assets -> Animations under the name "PlayerJump."
+43. This will create a PlayerJump animation and a "jump" animation controller.
+44. Drag the PlayerJump animation into the PlayerAnimationController and delete the "jump" animation controller.
+45. Place the PlayerJump state in the center of the triangle between PlayerIdle, PlayerRunRight and PlayerRunLeft.
+46. Add transitions to and from PlayerIdle, PlayerRunRight and PlayerRunLeft.
+47. For all the transitions *to* PlayerJump, set Transition to 0 (transition time) and uncheck the HasExitTime.
+48. For all the transitions *from* PlayerJump, drag the Transition time to be from 0 to 0.5 and keep HasExitTime checked. This will ensure the player has enough time to complete the jump animation.
+49. Go to parameters, and add a Trigger called "SpaceKeyPress."
+50. For all the transitions *to* PlayerJump, add the parameter "SpaceKeyPress."
+51. For all the transitions *from* PlayerJump, add the parameter "NoKeyPress."
+52. Now open up the CharacterController2DScript from Assets -> Scripts.
+53. We need to add code to trigger the jump animation; Modify the code as follows:
+
+In the Update method, change:
+```cs
+if (grounded)
+{
+	velocity.y = 0;
+
+	if (Input.GetButtonDown("Jump")) 
+		velocity.y = Mathf.Sqrt(2 * jumpHeight * Mathf.Abs(Physics2D.gravity.y));
+}
+```
+to
+```cs
+if (grounded)
+{
+	velocity.y = 0;
+
+	if (Input.GetButtonDown("Jump")) 
+        {
+                // Trigger the jump animation
+                animator.SetTrigger("SpaceKeyPress");
+                velocity.y = Mathf.Sqrt(2 * jumpHeight * Mathf.Abs(Physics2D.gravity.y));
+        }
+				
+}
+```
+
+50. Save the code and now your character should be able to jump! Try it out by clicking the play button!
+51. Next let's animate a turret.
+52. Locate the turret sprite in Sprites -> Enemies -> Turret.
+53. Since the turret spritesheet is set up a little differently, the steps to set it up are also different:
+    * Select it, change the texture type to Sprite, and set the Filter Mode to Point.
+    * Set the Sprite Mode to Multiple, and the Pixels Per Unit to 16.
+    * Open the Sprite Editor to begin splicing it.
+    * Click on the Slice menu.
+    * Change the type to "Grid by cell count."
+    * Set the Number of Columns to 6 and the Pivot to Bottom.
+    * Click Slice and Apply then close out of the window.
+54. Drag the now sliced turret spritesheet into the scene to create an animation.
+55. Save the animation in Assets -> Animations as "Turret."
+56. In the hierarchy for the scene, rename the new turret object as "Turret" and drag it into the Prefabs folder.
+57. Create a few of the turrets around the scene, preferably on building tops, by dragging them onto the scene from the Prefabs folder.
+58. For the finishing touch, we'll create an animated banner!
+59. Navigate to Assets -> Sprites -> Environment -> Animated Props and select the tilted-banner.
+60. The banner is similar to the player sprites, so the steps from Step 5 apply:
+    * Change the texture type to Sprite, and set the Filter Mode to Point.
+    * Set the Sprite Mode to Multiple, and the Pixels Per Unit to 16.
+    * Open the Sprite Editor to begin splicing it.
+    * Open the Slice menu, leave all the options as default and click Slice.
+    * Click apply and close out of the window.
+61. Drag the sprite into the scene to create an animation.
+62. Save it in the animations folder and name it "Banner"
+63. Rename the new banner object as "Banner" and drag it into the Prefabs folder to make it a prefab.
+64. If you zoom out of the scene, you'll be able to see multiple buildings. Create a few of the banners around the scene, probably on the sides of the buildings, by dragging them onto the scene from the Prefabs folder.
+65. Resize the banners to your liking by selecting them in the scene view and changing their x-y dimensions in the inspector, or by dragging the corners of the object in the scene view. 
+66. Congratulations on completing the 2D Animation Demo! Feel free to implement more animations on your own. 😄 👍 
