@@ -201,5 +201,6 @@ if (grounded)
 62. Save it in the animations folder and name it "Banner"
 63. Rename the new banner object in the hierarchy as "Banner" and drag it into the Prefabs folder to make it a prefab.
 64. If you zoom out of the scene, you'll be able to see multiple buildings. Create a few of the banners around the scene, probably on the sides of the buildings, by dragging them onto the scene from the Prefabs folder.
+![](https://i.gyazo.com/1437e6c9cb9219a6845004bcc18f13b1.png)
 65. Resize the banners to your liking by selecting them in the scene view and changing their x-y dimensions in the inspector, or by dragging the corners of the object in the scene view. 
 66. Congratulations on completing the 2D Animation Demo! Feel free to implement more animations on your own. 😄 👍 
