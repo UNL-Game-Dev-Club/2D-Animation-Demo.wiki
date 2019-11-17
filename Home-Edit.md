@@ -40,7 +40,7 @@ Welcome to the 2D-Animation-Demo wiki!
 ![](https://i.gyazo.com/6e5d89bebf70e46a1e87a6829adf9fa4.png)
 22. Now we need triggers to make the transitions happen under certain conditions. On the upper left corner of the animator window, select the Parameters tab (next to layers), and click on the "+", and click Trigger.
 23. Name the trigger "RightKeyPress".
-24. Make two more Triggers called "LeftKeyPress" and "NoKeyPress."
+24. Make two more Triggers called "LeftKeyPress" and "NoKeyPress". 
 ![](https://i.gyazo.com/f2e6e0515ddd5da7458288d0c9b82e9c.png)
 25. Now that we have triggers, we need to code them so that animations will trigger when we press certain keys.
 26. Open up the CharacterController2DScript from Assets -> Scripts.
