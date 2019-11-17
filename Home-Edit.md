@@ -17,6 +17,7 @@ Welcome to the 2D-Animation-Demo wiki!
 7. Select the "jump" sheet and go through the same steps as above.
 8. Grab the now sliced "idle" spritesheet in the file view and drag it onto the Scene View Window on top of the first building. This will create an animation for it.
 9.  Unity will ask you to save the animation. Create a new folder under Assets called "Animations" and save the animation there. It will create both an animation and animation controller. You can name it "PlayerIdle." The animation controller name will default to "idle_0." Let's change this to "PlayerAnimationController" in the animations folder.
+![](https://i.gyazo.com/0fab06fed4fde762b831193178c81343.png)
 10. Try running the game by clicking on the play button. Notice how the animation works but it doesn't seem quite right?
 11. Go to the PlayerAnimationController, select the "PlayerIdle" animation state in the middle, and under the inspector, change the Speed to 0.5. This will make the animation cycle at half the speed.
 12. Now we want to give the idle animation we created to the Player object.
