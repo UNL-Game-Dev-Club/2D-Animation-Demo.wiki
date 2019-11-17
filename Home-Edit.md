@@ -33,6 +33,7 @@ Welcome to the 2D-Animation-Demo wiki!
 16. When you let go, it will ask you to save it, so save it in Assets -> Animations as "PlayerRunRight."
 17. This will create a new animation controller called "run_0" in the Animations folder, but we can delete this since we already have an animation controller. You can also delete the "run_0" animation from the hierarchy.
 18. Next, open the PlayerAnimationController by double-clicking it. Drag the PlayerRunRight animation into the animation grid. This will create a new animation state in the controller.
+![](https://i.gyazo.com/b4212d7492b6746fc7dc26c373c0fbfe.png)
 19. Now we can add transitions.
 20. Right click on the PlayerRunRight animation state and select "Make Transition." This will allow you to click on another state to link a transition between them.
 21. Make transitions from PlayerRunRight to PlayerIdle and from PlayerIdle to PlayerRunRight.
