@@ -171,10 +171,10 @@ if (grounded)
 }
 ```
 
-50. Save the code and now your character should be able to jump! Try it out by clicking the play button!
-51. Next let's animate a turret.
-52. Locate the turret sprite in Sprites -> Enemies -> Turret.
-53. Since the turret spritesheet is set up a little differently, the steps to set it up are also different:
+54. Save the code and now your character should be able to jump! Try it out by clicking the play button!
+55. Next let's animate a turret.
+56. Locate the turret sprite in Sprites -> Enemies -> Turret.
+57. Since the turret spritesheet is set up a little differently, the steps to set it up are also different:
     * Select it, change the texture type to Sprite, and set the Filter Mode to Point.
     * Set the Sprite Mode to Multiple, and the Pixels Per Unit to 16.
     * Open the Sprite Editor to begin splicing it.
@@ -183,24 +183,24 @@ if (grounded)
     * Set the Number of Columns to 6 and the Pivot to Bottom.
     * Click Slice and Apply then close out of the window.
 ![](https://i.gyazo.com/a88b1641ce160d787f2aa2ad5d074588.png)
-54. Drag the now sliced turret spritesheet into the scene to create an animation.
-55. Save the animation in Assets -> Animations as "Turret."
-56. In the hierarchy for the scene, rename the new turret object in the hierarchy as "Turret" and drag it into the Prefabs folder.
+58. Drag the now sliced turret spritesheet into the scene to create an animation.
+59. Save the animation in Assets -> Animations as "Turret."
+60. In the hierarchy for the scene, rename the new turret object in the hierarchy as "Turret" and drag it into the Prefabs folder.
 ![](https://i.gyazo.com/c214fadc0cad234e3d6099feff09b3b7.png)
-57. Create a few of the turrets around the scene, preferably on building tops, by dragging them onto the scene from the Prefabs folder.
-58. For the finishing touch, we'll create an animated banner!
-59. Navigate to Assets -> Sprites -> Environment -> Animated Props and select the tilted-banner.
-60. The banner is similar to the player sprites, so the steps from Step 5 apply:
+61. Create a few of the turrets around the scene, preferably on building tops, by dragging them onto the scene from the Prefabs folder.
+62. For the finishing touch, we'll create an animated banner!
+63. Navigate to Assets -> Sprites -> Environment -> Animated Props and select the tilted-banner.
+64. The banner is similar to the player sprites, so the steps from Step 5 apply:
     * Change the texture type to Sprite, and set the Filter Mode to Point.
     * Set the Sprite Mode to Multiple, and the Pixels Per Unit to 16.
     * Open the Sprite Editor to begin splicing it.
     * Open the Slice menu, change the type to automatic and the pivot to center, and click Slice.
     * Click apply and close out of the window.
 ![](https://i.gyazo.com/41677e203df1c972b2704fbbe6dedb01.png)
-61. Drag the sprite into the scene to create an animation.
-62. Save it in the animations folder and name it "Banner"
-63. Rename the new banner object in the hierarchy as "Banner" and drag it into the Prefabs folder to make it a prefab.
-64. If you zoom out of the scene, you'll be able to see multiple buildings. Create a few of the banners around the scene, probably on the sides of the buildings, by dragging them onto the scene from the Prefabs folder.
+65. Drag the sprite into the scene to create an animation.
+66. Save it in the animations folder and name it "Banner"
+67. Rename the new banner object in the hierarchy as "Banner" and drag it into the Prefabs folder to make it a prefab.
+68. If you zoom out of the scene, you'll be able to see multiple buildings. Create a few of the banners around the scene, probably on the sides of the buildings, by dragging them onto the scene from the Prefabs folder.
 ![](https://i.gyazo.com/1437e6c9cb9219a6845004bcc18f13b1.png)
-65. Resize the banners to your liking by selecting them in the scene view and changing their x-y dimensions in the inspector, or by dragging the corners of the object in the scene view. 
-66. Congratulations on completing the 2D Animation Demo! Feel free to implement more animations on your own. 😄 👍 
+69. Resize the banners to your liking by selecting them in the scene view and changing their x-y dimensions in the inspector, or by dragging the corners of the object in the scene view. 
+70. Congratulations on completing the 2D Animation Demo! Feel free to implement more animations on your own. 😄 👍 
