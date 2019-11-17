@@ -12,6 +12,7 @@ Welcome to the 2D-Animation-Demo wiki!
     * Click on "Sprite Editor" button to edit the spritesheet, a new window will pop up.
     * Click on Slice menu button in the upper left corner, then when the settings window opens, change the pivot to "Bottom."
     * Click on the Slice button within the menu, then click on Apply in the upper right corner of the sprite editor.
+![](https://i.gyazo.com/7a634b1994f9b6e71f28677a34538371.png)
 6. Select the "run" sheet and go through the same steps as above.
 7. Select the "jump" sheet and go through the same steps as above.
 8. Grab the now sliced "idle" spritesheet in the file view and drag it onto the Scene View Window on top of the first building. This will create an animation for it.
