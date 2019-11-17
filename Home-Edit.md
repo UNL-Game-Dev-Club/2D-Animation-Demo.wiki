@@ -133,6 +133,7 @@ else
 47. For all the transitions *to* PlayerJump, set Transition Duration to 0 and uncheck "Has Exit Time".
 ![](https://i.gyazo.com/5bb493c8fa0e99236e7dc2fb6b352ac7.png)
 48. For all the transitions *from* PlayerJump, drag the Transition time handles to be from 0 to 0.5 and keep HasExitTime checked. This will ensure the player has enough time to complete the jump animation.
+![](https://i.gyazo.com/a07400470afff131745ba5c825cf8e32.png)
 49. Go to parameters, and add a Trigger called "SpaceKeyPress".
 50. For all the transitions *to* PlayerJump, add the parameter "SpaceKeyPress."
 51. For the transition from PlayerJump to PlayerRunLeft, add the parameter "LeftKeyPress". For the transition from PlayerJump to PlayerRunRight, add the parameter "RightKeyPress".
