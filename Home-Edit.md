@@ -182,6 +182,7 @@ if (grounded)
     * Change the type to "Grid by cell count."
     * Set the Number of Columns to 6 and the Pivot to Bottom.
     * Click Slice and Apply then close out of the window.
+![](https://i.gyazo.com/a88b1641ce160d787f2aa2ad5d074588.png)
 54. Drag the now sliced turret spritesheet into the scene to create an animation.
 55. Save the animation in Assets -> Animations as "Turret."
 56. In the hierarchy for the scene, rename the new turret object in the hierarchy as "Turret" and drag it into the Prefabs folder.
