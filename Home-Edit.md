@@ -127,8 +127,11 @@ else
 ![](https://i.gyazo.com/88b0071bd5119366edda30b7b5d9468e.png)
 44. Return to the Animator window. Drag the PlayerJump animation into the PlayerAnimationController animation grid and delete the "jump_0" animation controller from the project folder and the hierarchy.
 45. Place the PlayerJump state in the center of the triangle between PlayerIdle, PlayerRunRight and PlayerRunLeft.
+![](https://i.gyazo.com/e33f3a6d9fbc2da27721fb3878a9ce8c.png)
 46. Add transitions to PlayerJump from PlayerIdle, PlayerRunRight and PlayerRunLeft. Add them from PlayerJump back to those states as well.
+![](https://i.gyazo.com/6cbe38d10fc9fdc35148452ca506ad39.png)
 47. For all the transitions *to* PlayerJump, set Transition Duration to 0 and uncheck "Has Exit Time".
+![](https://i.gyazo.com/5bb493c8fa0e99236e7dc2fb6b352ac7.png)
 48. For all the transitions *from* PlayerJump, drag the Transition time handles to be from 0 to 0.5 and keep HasExitTime checked. This will ensure the player has enough time to complete the jump animation.
 49. Go to parameters, and add a Trigger called "SpaceKeyPress".
 50. For all the transitions *to* PlayerJump, add the parameter "SpaceKeyPress."
