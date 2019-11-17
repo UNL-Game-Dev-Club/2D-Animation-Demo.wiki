@@ -135,8 +135,12 @@ else
 48. For all the transitions *from* PlayerJump, drag the Transition time handles to be from 0 to 0.5 and keep HasExitTime checked. This will ensure the player has enough time to complete the jump animation.
 ![](https://i.gyazo.com/a07400470afff131745ba5c825cf8e32.png)
 49. Go to parameters, and add a Trigger called "SpaceKeyPress".
+![](https://i.gyazo.com/de15a923e41ea6f7199243025cf3436a.png)
 50. For all the transitions *to* PlayerJump, add the parameter "SpaceKeyPress."
+![](https://i.gyazo.com/a138a350f121bdbfb121e1cee677b6fa.png)
 51. For the transition from PlayerJump to PlayerRunLeft, add the parameter "LeftKeyPress". For the transition from PlayerJump to PlayerRunRight, add the parameter "RightKeyPress".
+![](https://i.gyazo.com/b63e1eff1d9834f8eb1fd23fc118e408.png)
+![](https://i.gyazo.com/516d546accb00ee136f05636d213c7a8.png)
 52. Now open up the CharacterController2DScript from Assets -> Scripts.
 53. We need to add code to trigger the jump animation; Modify the code as follows:
 
