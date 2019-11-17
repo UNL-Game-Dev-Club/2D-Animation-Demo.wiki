@@ -26,6 +26,7 @@ Welcome to the 2D-Animation-Demo wiki!
     * Select the currently green player object "Player" in the hierarchy. Under the sprite renderer in the inspector, replace the "Player" sprite with "idle" from Assets -> Sprites -> Player by dragging the frame "idle_0" from the "idle" sprite on top of the previously named "Player" sprite.
     * Then edit the collider (green outline) to fit the sprite. This can be done by clicking on "Edit Collider" under the Box Collider 2D section in the inspector and dragging the edges of the green box to fit the player. We find an offset of (0, 1.5) and a size of (1.1, 3) to be sufficient.
     * Go to Assets -> Animations and click and drag the PlayerAnimationController into the player's components in the inspector.
+![](https://i.gyazo.com/0f31ec7eee3496ecaccc7af6201b7a39.png)
 13. Now that the player object as the animation and sprite we wanted, we can delete the "idle_0" animation object from the scene by selecting it in the hierarchy and hitting the delete key.
 14. Move the Player to a sensible location on top of the building so that she's not floating in midair. Now we can add more animations!
 15. Create the run right animation by grabbing the spritesheet "run" from Assets -> Sprites -> Player and dragging it into the scene.
