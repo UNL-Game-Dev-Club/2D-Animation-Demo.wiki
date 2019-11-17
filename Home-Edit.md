@@ -37,6 +37,7 @@ Welcome to the 2D-Animation-Demo wiki!
 19. Now we can add transitions.
 20. Right click on the PlayerRunRight animation state and select "Make Transition." This will allow you to click on another state to link a transition between them.
 21. Make transitions from PlayerRunRight to PlayerIdle and from PlayerIdle to PlayerRunRight.
+![](https://gyazo.com/6e5d89bebf70e46a1e87a6829adf9fa4)
 22. Now we need triggers to make the transitions happen under certain conditions. On the upper left corner of the animator window, select the Parameters tab (next to layers), and click on the "+", and click Trigger.
 23. Name the trigger "RightKeyPress".
 24. Make two more Triggers called "LeftKeyPress" and "NoKeyPress."
