@@ -1,16 +1,18 @@
 Welcome to the 2D-Animation-Demo wiki! 
-1. Create your own branch from master or a fork by clicking the fork button in the upper right area of github. **Do not commit to master.**
+1. Create your own branch from master or a fork. **Do not commit to master.**
+    * To make a branch, navigate to the "Code" tab of the repository, locate the "Branch" dropdown above and to the left of the folder structure, click it, type in a name for your new branch, and click "Create branch".
+    * To make a fork, click the button that says "Fork" in the top-right corner of the repository on Github.
 2. Clone or download the repository from [https://github.com/UNL-Game-Dev-Club/2D-Animation-Demo.git](https://github.com/UNL-Game-Dev-Club/2D-Animation-Demo.git)
 3. Once the repository is cloned, we can start with the Player animations after opening it in Unity (version 2019.2+).
 4. Now in Unity, in the folder view, go to Assets -> Sprites -> Player
 5. Select the "idle" sheet and go through these steps one at a time:
-   * In the inspector, change Texture Type to "Sprite (2D and UI)."
-   * Change Sprite Mode to "Multiple."
-   * Change Pixels Per Unit to 16.
-   * Change the Filter Mode to Point.
-   * Click on "Sprite Editor" button to edit the spritesheet, a new window will pop up.
-   * Click on Slice menu button in the upper left corner, then when the settings window opens, change the pivot to "Bottom."
-   * Click on the Slice button within the menu, then click on Apply in the upper right corner or the sprite editor.
+    * In the inspector, change Texture Type to "Sprite (2D and UI)."
+    * Change Sprite Mode to "Multiple."
+    * Change Pixels Per Unit to 16.
+    * Change the Filter Mode to Point.
+    * Click on "Sprite Editor" button to edit the spritesheet, a new window will pop up.
+    * Click on Slice menu button in the upper left corner, then when the settings window opens, change the pivot to "Bottom."
+    * Click on the Slice button within the menu, then click on Apply in the upper right corner or the sprite editor.
 6. Select the "run" sheet and go through the same steps as above.
 7. Select the "jump" sheet and go through the same steps as above.
 8. Grab the now sliced "idle" spritesheet in the file view and drag it onto the Scene View Window on top of the first building. This will create an animation for it.
