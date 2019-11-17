@@ -20,6 +20,7 @@ Welcome to the 2D-Animation-Demo wiki!
 ![](https://i.gyazo.com/0fab06fed4fde762b831193178c81343.png)
 10. Try running the game by clicking on the play button. Notice how the animation works but it doesn't seem quite right?
 11. Go to the PlayerAnimationController, select the "PlayerIdle" animation state in the middle, and under the inspector, change the Speed to 0.5. This will make the animation cycle at half the speed.
+![](https://i.gyazo.com/93bd65cccc9b473fac43ef79b8be7ea2.png)
 12. Now we want to give the idle animation we created to the Player object.
     * Go back to the scene view.
     * Select the currently green player object "Player" in the hierarchy. Under the sprite renderer in the inspector, replace the "Player" sprite with "idle" from Assets -> Sprites -> Player by dragging the frame "idle_0" from the "idle" sprite on top of the previously named "Player" sprite.
