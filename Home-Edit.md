@@ -102,8 +102,9 @@ else
 ```
 
 28. Now that we gave our triggers some code we need to go back to the animation controller and give our transitions these triggers.
-29. In the animation controller, select the transition for PlayerIdle to PlayerRunRight and in the inspector, click the plus button under "Conditions" and include the parameter "RightKeyPress." This will tell the animator to transition to the next state given the parameter is triggered.
+29. In the animation controller, select the transition from PlayerIdle to PlayerRunRight and in the inspector, click the plus button under "Conditions" and include the parameter "RightKeyPress." This will tell the animator to transition to the next state given the parameter is triggered.
 30. Now that we have a condition, we need to make sure that the transition is instant and has no exit time since we want the animation to change the moment a keypress is given. In the inspector, uncheck "HasExitTime" and select the settings dropdown right above the timeline and set the "Transition Duration" parameter to 0.
+![](https://i.gyazo.com/39e9069434218f4db98546d400f4edde.png)
 31. Update the transition from PlayerRunRight to PlayerIdle to include the parameter "NoKeyPress" using the same previous two steps. Once again, uncheck "Has Exit Time" and set the Transition Duration to 0.
 32. Now we need to create a new state for running left.
 33. Right click anywhere in the animation controller state view and create a new state.
