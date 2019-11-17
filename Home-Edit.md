@@ -106,11 +106,15 @@ else
 30. Now that we have a condition, we need to make sure that the transition is instant and has no exit time since we want the animation to change the moment a keypress is given. In the inspector, uncheck "HasExitTime" and select the settings dropdown right above the timeline and set the "Transition Duration" parameter to 0.
 ![](https://i.gyazo.com/39e9069434218f4db98546d400f4edde.png)
 31. Update the transition from PlayerRunRight to PlayerIdle to include the parameter "NoKeyPress" using the same previous two steps. Once again, uncheck "Has Exit Time" and set the Transition Duration to 0.
+![](https://i.gyazo.com/094024f04f35d722ff929d49cbb30e85.png)
 32. Now we need to create a new state for running left.
-33. Right click anywhere in the animation controller state view and create a new state.
-34. Add PlayerRunRight Assets -> Animations to the Motion parameter in the Inspector for the new state. Rename the new state in the inspector as RunPlayerLeft.
+33. Right click PlayerRunRight and copy it. Right click elsewhere and paste it.
+34. Rename the new state in the inspector as PlayerRunLeft.
+![](https://i.gyazo.com/b92bbad33c30967d7975a0dd0b5ffb7c.png)
 35. Create the transition like before from PlayerIdle to PlayerRunLeft and include the parameter "LeftKeyPress" as shown in previous steps. Also make sure to remove transition duration and exit time as previous.
+![](https://i.gyazo.com/1a1d46331ef30667a93476b430240c7e.png)
 36. Create the transitions from PlayerRunLeft to PlayerIdle and include the parameter "NoKeyPress". Also make sure to remove transition duration and exit time as previous.
+![](https://i.gyazo.com/b30454008b4d1cb79c853fcbc9b89aa8.png)
 37. Also create transitions between PlayerRunLeft and PlayerRunRight.
 38. The transition to PlayerRunLeft from PlayerRunRight should include the parameter "LeftKeyPress" and the transition to PlayerRunRight from PlayerRunLeft should include the parameter "RightKeyPress."
 39.  Make sure that for each transition has "HasExitTime" unchecked and no transition duration.
