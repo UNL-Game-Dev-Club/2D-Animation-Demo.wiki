@@ -124,6 +124,7 @@ else
 41. Now in the Sprites -> Player folder, drag the "jump" spritesheet onto the scene to get the jump animations.
 42. Save it in Assets -> Animations under the name "PlayerJump."
 43. This will create a PlayerJump animation and a "jump" animation controller.
+![](https://i.gyazo.com/88b0071bd5119366edda30b7b5d9468e.png)
 44. Return to the Animator window. Drag the PlayerJump animation into the PlayerAnimationController animation grid and delete the "jump_0" animation controller from the project folder and the hierarchy.
 45. Place the PlayerJump state in the center of the triangle between PlayerIdle, PlayerRunRight and PlayerRunLeft.
 46. Add transitions to PlayerJump from PlayerIdle, PlayerRunRight and PlayerRunLeft. Add them from PlayerJump back to those states as well.
