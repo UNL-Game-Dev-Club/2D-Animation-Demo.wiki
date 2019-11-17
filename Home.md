@@ -9,7 +9,7 @@ Welcome to the 2D-Animation-Demo wiki!
 * Change the Filter Mode to Point.
 * Change Sprite Mode to "Multiple."
 * Click on the Sprite Editor to edit the spritesheet.
-* Click on Slice, then when the window opens change the pivot to "Bottom," for the 
+* Click on Slice, then when the window opens change the pivot to "Bottom."
 * Click on the Slice button, then click on Apply.
 6. Grab the "idle" spritesheet and drag it onto the scene. This will create an animation for it.
 7. The animation controller name will default to "idle." Let's change this to "PlayerAnimationController"
