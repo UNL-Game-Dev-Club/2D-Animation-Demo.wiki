@@ -186,6 +186,7 @@ if (grounded)
 54. Drag the now sliced turret spritesheet into the scene to create an animation.
 55. Save the animation in Assets -> Animations as "Turret."
 56. In the hierarchy for the scene, rename the new turret object in the hierarchy as "Turret" and drag it into the Prefabs folder.
+![](https://i.gyazo.com/c214fadc0cad234e3d6099feff09b3b7.png)
 57. Create a few of the turrets around the scene, preferably on building tops, by dragging them onto the scene from the Prefabs folder.
 58. For the finishing touch, we'll create an animated banner!
 59. Navigate to Assets -> Sprites -> Environment -> Animated Props and select the tilted-banner.
@@ -195,6 +196,7 @@ if (grounded)
     * Open the Sprite Editor to begin splicing it.
     * Open the Slice menu, change the type to automatic and the pivot to center, and click Slice.
     * Click apply and close out of the window.
+![](https://i.gyazo.com/41677e203df1c972b2704fbbe6dedb01.png)
 61. Drag the sprite into the scene to create an animation.
 62. Save it in the animations folder and name it "Banner"
 63. Rename the new banner object in the hierarchy as "Banner" and drag it into the Prefabs folder to make it a prefab.
