@@ -118,6 +118,8 @@ else
 37. Also create transitions between PlayerRunLeft and PlayerRunRight.
 38. The transition to PlayerRunLeft from PlayerRunRight should include the parameter "LeftKeyPress" and the transition to PlayerRunRight from PlayerRunLeft should include the parameter "RightKeyPress."
 39.  Make sure that for each transition has "HasExitTime" unchecked and no transition duration.
+![](https://i.gyazo.com/4f902ea2c6ff8d7d17aea146d8f62e1b.png)
+![](https://i.gyazo.com/e5f1b21ac34314fc5b55f7109da84257.png)
 40. Now we can add the animations for jumping!
 41. Now in the Sprites -> Player folder, drag the "jump" spritesheet onto the scene to get the jump animations.
 42. Save it in Assets -> Animations under the name "PlayerJump."
