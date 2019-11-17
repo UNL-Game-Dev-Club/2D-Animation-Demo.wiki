@@ -19,7 +19,7 @@ Welcome to the 2D-Animation-Demo wiki!
 11. Go to the PlayerAnimationController, select the "PlayerIdle" animation state in the middle, and under the inspector, change the Speed to 0.5. This will make the animation cycle at half the speed.
 12. Now we want to give the idle animation we created to the Player object.
     * Go back to the scene view.
-    * Select the currently green player object "Player" in the hierarchy. Under the sprite renderer in the inspector, replace the "Player" sprite with "idle" from Assets -> Sprites -> Player by dragging the "idle" sprite on top of the previously named "Player" sprite.
+    * Select the currently green player object "Player" in the hierarchy. Under the sprite renderer in the inspector, replace the "Player" sprite with "idle" from Assets -> Sprites -> Player by dragging the frame "idle_0" from the "idle" sprite on top of the previously named "Player" sprite.
     * Then edit the collider (green outline) to fit the sprite. This can be done by clicking on "Edit Collider" under the Box Collider 2D section in the inspector and dragging the edges of the green box to fit the player. We find an offset of (0, 1.5) and a size of (1.1, 3) to be sufficient.
     * Go to Assets -> Animations and click and drag the PlayerAnimationController into the player's components in the inspector.
 13. Now that the player object as the animation and sprite we wanted, we can delete the "idle_0" animation object from the scene by selecting it in the hierarchy and hitting the delete key.
