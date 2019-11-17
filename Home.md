@@ -12,16 +12,16 @@ Welcome to the 2D-Animation-Demo wiki!
 * Click on Slice, then when the window opens change the pivot to "Bottom."
 * Click on the Slice button, then click on Apply.
 6. Grab the "idle" spritesheet and drag it onto the Scene View on top of the first building. This will create an animation for it.
-7. The animation controller name will default to "idle." Let's change this to "PlayerAnimationController"
+7. Unity will ask you to save the animation. Create and new folder under Assets called "Animations" and save the animation there. You can name it "PlayerIdle." The animation controller name will default to "idle_0." Let's change this to "PlayerAnimationController."
 8. Try running the game by clicking on the play button.
 9. Notice how the animation works but it doesn't seem quite right.
-10. Go to the PlayerAnimationController and change the Speed to 0.5.
+10. Go to the PlayerAnimationController and change the Speed for the idle state to 0.5.
 11. Replace the Player sprite with "idle_0" and edit the collider to fit the sprite.
 12. Move the Player to a sensible location on top of the building so that she's not floating in midair.
-13. Now we can add more animations!
+13. Add an Animator to the player and set the Controller to be the PlayerAnimationController. Since we added the animation to the Player, we can delete the other animation from the Scene. Now we can add more animations!
 14. Create the run right animation by grabbing the spritesheet "run" and dragging it into the scene.
 15. When you let go, it will ask you to save it, so save it in Assets -> Animations under PlayerRunRight.
-16. This will create a new animation controller called "run," but we can delete this since we already have an animation controller.
+16. This will create a new animation controller called "run_0," but we can delete this since we already have an animation controller.
 17. Next, we can go back to the original PlayerAnimationController and drag the PlayerRunRight animation to it.
 18. Now we can add transitions.
 19. Right click on the PlayerRunRight animation state to create a transition.
