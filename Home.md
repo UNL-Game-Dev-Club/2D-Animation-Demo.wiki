@@ -1,7 +1,7 @@
 Welcome to the 2D-Animation-Demo wiki! 
 1. Navigate to [https://github.com/UNL-Game-Dev-Club/2D-Animation-Demo.git](https://github.com/UNL-Game-Dev-Club/2D-Animation-Demo.git) on your browser
 2. Clone or download the repository
-3. Once the repository is cloned, we can start with the Player animations after opening it in Unity (version 2019.2+). Open the scene "SampleScene" in the folder Assets -> Scenes. If the view is in 3D mode, click on the 2D button in the the upper right corner of the Scene View.
+3. Once the repository is cloned, we can start with the Player animations after opening it in Unity (version 2019.2+). Open the scene "SampleScene" in the folder Assets -> Scenes. If the view is in 3D mode, click on the 2D button in the the upper left corner of the Scene View.
 ![](https://i.gyazo.com/673550103808edbbde2b795808cf367b.png)
 4. In the folder view, go to Assets -> Sprites -> Player
 5. Select the "idle" sheet and go through these steps one at a time:
