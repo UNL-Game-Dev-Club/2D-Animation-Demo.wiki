@@ -204,3 +204,6 @@ if (grounded)
 ![](https://i.gyazo.com/1437e6c9cb9219a6845004bcc18f13b1.png)
 69. Resize the banners to your liking by selecting them in the scene view and changing their x-y dimensions in the inspector, or by dragging the corners of the object in the scene view. 
 70. Congratulations on completing the 2D Animation Demo! Feel free to implement more animations on your own. 😄 👍 
+
+Credits:
+Sprites from [https://ansimuz.itch.io/warped-city](https://ansimuz.itch.io/warped-city) made by ansimuz.
